@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.playwright/
+test-results/
+playwright-report/
+*.pyc
+.env
+
+# Adicionado na preparação do upload
+node_modules/
